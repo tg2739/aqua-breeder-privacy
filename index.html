@@ -23,7 +23,7 @@
 
 <h1 id="korean">개인정보 처리방침</h1>
 <p class="meta"><strong>앱 이름:</strong> 아쿠아 브리더 (Aqua Breeder) — Android · iOS<br>
-<strong>시행일 · 최종 업데이트:</strong> 2026-11-18<br>
+<strong>시행일 · 최종 업데이트:</strong> 2026-12-15<br>
 <strong>문의:</strong> <a href="mailto:pkhg3339@gmail.com">pkhg3339@gmail.com</a><br>
 <strong>English version:</strong> <a href="#english">jump to English ↓</a></p>
 
@@ -68,9 +68,24 @@
   <li><strong>저장 위치:</strong> Google Cloud Firestore (본인 uid 아래). 앱은 이 기록을 고치거나 지울 수 없습니다(환불 뒤 기록만 지워 회수를 피하는 것을 막기 위함).</li>
 </ul>
 
+<h2 id="ranking">5-1. 랭킹과 구경 (선택 — 스스로 켠 사람만)</h2>
+<p>다른 이용자와 순위를 겨루고 서로의 어항을 구경하는 기능입니다. <strong>기본은 꺼져 있으며</strong>, 계정을 연결한 이용자가 랭킹 화면에서 "랭킹 참여"를 직접 켜고 안내에 동의한 경우에만 아래 정보가 다른 이용자에게 보입니다. 켜지 않으면 아무것도 공개되지 않습니다.</p>
+<ul>
+  <li><strong>다른 이용자에게 보이는 정보(진열장):</strong> 브리더 이름, 브리더 레벨·경험치, 프로필 꾸미기, 어항 구성(단계·장식·배경·바닥재·장비), 생물(이름·품종·유전 정보·광채·세대·태어난 날 — 최대 60마리), 도감 진행.</li>
+  <li><strong>순위표:</strong> 순위에 오른 이용자의 브리더 이름, 레벨, 단짝 생물, 랭킹 점수(이번 주 · 이번 달 · 지금까지 쌓은 브리더 경험치), 순위, 입상으로 받은 테두리가 표시됩니다. 순위표는 이주 · 이달 · 전체 판마다 상위 100명만 표시되며, 주와 달이 끝날 때 이주 · 이달 판의 1~3위는 입상 기록으로 남습니다.</li>
+  <li><strong>보이지 않는 정보:</strong> 이메일 주소, 코인, 결제 기록, 생물의 돌봄 상태(포만·컨디션 등), 일지는 공개되지 않습니다.</li>
+  <li><strong>계정 식별자(uid):</strong> 순위표의 줄과 진열장을 잇는 데 쓰이며, 화면에 표시되지는 않지만 순위를 보는 이용자의 앱에 전달됩니다. 이 식별자로 읽을 수 있는 것은 공개한 진열장뿐입니다(세이브는 본인만 접근).</li>
+  <li><strong>누가 볼 수 있나:</strong> 계정을 연결한(로그인한) 이용자.</li>
+  <li><strong>받은 좋아요:</strong> 내 진열장이 받은 좋아요의 수가 진열장을 보는 이용자와 나에게 표시됩니다(누가 눌렀는지는 표시되지 않습니다). 좋아요는 취소할 수 없습니다.</li>
+  <li><strong>좋아요·신고·차단:</strong> 다른 이용자의 어항에 좋아요를 누르거나 신고하면 그 기록(받은 이용자와 누른 이용자의 계정 식별자, 시각, 신고 사유 — 정해진 세 가지 중 하나)이 저장됩니다. 중복 방지와 신고 처리에 사용하며 <strong>180일이 지나면 삭제</strong>합니다. 차단 목록은 이용자 기기에만 저장됩니다.</li>
+  <li><strong>부적절한 이름:</strong> 브리더 이름·생물 이름의 금칙어는 자동으로 가려지며, 신고가 쌓인 진열장은 순위표에서 제외되고 다른 이용자에게 보이지 않게 됩니다.</li>
+  <li><strong>끄기:</strong> 랭킹 화면에서 언제든 끌 수 있습니다. 끄는 즉시 진열장의 내용이 지워지고, 약 1시간 안에 순위표에서 빠집니다. 다른 이용자의 기기가 이미 받아 둔 화면에는 잠시(최대 약 1시간) 남을 수 있습니다. 랭킹에서의 점수와 순위는 사라지며, 다시 참여하면 이주 · 이달 점수는 0에서 다시 시작합니다. 다만 나갔다 다시 들어오는 방법으로 같은 점수를 되풀이해 받지 못하도록, 계정 식별자와 몇 가지 숫자(성취 경험치의 기준값, 받은 좋아요·신고의 수), 나간 시각을 <strong>180일 동안</strong> 보관한 뒤 삭제합니다. 신고로 가려진 상태와 입상으로 받은 테두리도 나간 뒤에 남습니다(다시 참여해도 가림이 풀리지 않게 하기 위함입니다). 이메일로 삭제를 요청하시면(11항) 이 기록까지 모두 지웁니다. <strong>로그아웃만으로는 꺼지지 않습니다</strong> — 참여는 계정에 속하므로, 그만두려면 랭킹 화면에서 직접 꺼 주세요(계정을 삭제하면 함께 지워집니다).</li>
+  <li><strong>저장 위치:</strong> Google Cloud Firestore.</li>
+</ul>
+
 <h2>6. 권한</h2>
 <ul>
-  <li><strong>Android:</strong> <code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code>(클라우드 저장 · 광고 불러오기), <code>AD_ID</code>(보상형 광고), <code>POST_NOTIFICATIONS</code>(돌봄 알림 — 물맞춤 끝 · 치어 · 무늬 공개 · 휴식 끝 · 배고픔 · 수질 · 오늘의 할 일. 밤 22시 ~ 아침 8시에는 울리지 않습니다), <code>SYSTEM_ALERT_WINDOW</code> · <code>FOREGROUND_SERVICE</code>(선택 — "물방울 친구": 이용자가 직접 켤 때만 다른 앱 위에 작은 물방울을 띄웁니다. 다른 앱의 화면을 읽거나 분석하지 않습니다), <code>SET_WALLPAPER</code>(선택 — "어항 배경화면").</li>
+  <li><strong>Android:</strong> <code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code>(클라우드 저장 · 광고 불러오기), <code>AD_ID</code>(보상형 광고), <code>POST_NOTIFICATIONS</code>(돌봄 알림 — 물맞춤 끝 · 치어 · 무늬 공개 · 휴식 끝 · 배고픔 · 수질 · 오늘의 할 일 · 랭킹 마감(참여한 사람만). 밤 22시 ~ 아침 8시에는 울리지 않습니다), <code>SYSTEM_ALERT_WINDOW</code> · <code>FOREGROUND_SERVICE</code>(선택 — "물방울 친구": 이용자가 직접 켤 때만 다른 앱 위에 작은 물방울을 띄웁니다. 다른 앱의 화면을 읽거나 분석하지 않습니다), <code>SET_WALLPAPER</code>(선택 — "어항 배경화면").</li>
   <li><strong>iOS:</strong> 알림(위와 같은 돌봄 알림, 기기 안에서 예약), 실시간 현황(잠금화면의 번식통 진행 표시), 추적 허용(4항 — 광고를 볼 때만 묻습니다). 프로필 사진은 사진 보관함 권한 없이 이용자가 고른 한 장만 받아 기기 안에만 보관합니다.</li>
 </ul>
 
@@ -93,7 +108,7 @@
 </ol>
 
 <p><strong>삭제되는 데이터:</strong> 이메일 주소, 표시 이름, 사용자 식별자(uid), 클라우드에 저장된 게임 진행 데이터(생물 · 번식통 · 코인 · 도감 · 기록 · 꾸민 어항 등) 전부.<br>
-<strong>보관되는 데이터:</strong> 5항의 <strong>결제 기록</strong>(거래 식별자, 상품 ID, 코인 수, 지급 시각, uid)은 계정을 삭제한 뒤에도 거래 기록으로 보관합니다. 환불 · 결제 분쟁 처리와 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 대금 결제 및 재화 공급 기록 보존(5년)을 위한 것이며, 그 밖의 용도로 쓰지 않고 보존 기간이 지나면 삭제합니다.<br>
+<strong>보관되는 데이터:</strong> 5항의 <strong>결제 기록</strong>(거래 식별자, 상품 ID, 코인 수, 지급 시각, uid)은 계정을 삭제한 뒤에도 거래 기록으로 보관합니다. 환불 · 결제 분쟁 처리와 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 대금 결제 및 재화 공급 기록 보존(5년)을 위한 것이며, 그 밖의 용도로 쓰지 않고 보존 기간이 지나면 삭제합니다. 5-1항의 <strong>좋아요·신고 기록</strong>(계정 식별자와 시각)은 중복 방지와 신고 처리를 위해 계정 삭제 뒤에도 남을 수 있으며, 기록된 날부터 180일이 지나면 삭제합니다. 랭킹에 참여했던 계정은 5-1항의 <strong>재참여 방지용 기준값</strong>(계정 식별자, 몇 가지 숫자, 나간 시각)이 같은 이유로 180일 동안 남은 뒤 삭제됩니다.<br>
 <strong>로컬(기기) 데이터:</strong> 클라우드 삭제와 별개로, 기기에 남은 로컬 데이터는 앱 제거 또는 위 "방법 1"로 즉시 삭제할 수 있습니다.</p>
 
 <p class="notice"><strong>English summary —</strong> App: Aqua Breeder (Android &amp; iOS). To delete your account and data: (1) In-app — Settings → Account → <strong>"Delete account"</strong> removes your cloud save and account immediately after you confirm it's you by signing in again with the method you used (Google or Apple); for Sign in with Apple, the Apple sign-in token is revoked too. "Start a new tank" only resets your progress and keeps the account. Uninstalling the app also removes all local data. (2) By email — send a request to pkhg3339@gmail.com with the subject "Aqua Breeder account deletion request" and the account email you used (Google or Apple); we delete your cloud data within 7 business days and confirm by reply. Purchase records (transaction ID, product ID, coins granted, time, user ID) are kept after deletion as transaction records, for refunds, payment disputes and legally required record-keeping (5 years under Korean e-commerce law), and are deleted after that period.</p>
@@ -119,7 +134,7 @@
 
 <h1 id="english">Privacy Policy (English)</h1>
 <p class="meta"><strong>App name:</strong> Aqua Breeder — Android · iOS<br>
-<strong>Effective / last updated:</strong> 2026-11-18<br>
+<strong>Effective / last updated:</strong> 2026-12-15<br>
 <strong>Contact:</strong> <a href="mailto:pkhg3339@gmail.com">pkhg3339@gmail.com</a><br>
 <strong>한국어:</strong> <a href="#korean">jump to Korean ↑</a></p>
 
@@ -164,9 +179,24 @@
   <li><strong>Storage location:</strong> Google Cloud Firestore (under your uid). The App cannot modify or delete these records (so a refund cannot be hidden by deleting its record).</li>
 </ul>
 
+<h2 id="ranking-en">5-1. Rankings and visiting (optional — only if you turn it on)</h2>
+<p>A feature for competing with other players and visiting each other's tanks. <strong>It is off by default.</strong> The information below becomes visible to other players only if a player with a linked account turns on "Join the rankings" on the Rankings screen and agrees to the notice. If you never turn it on, nothing is shown to anyone.</p>
+<ul>
+  <li><strong>Shown to other players (your showcase):</strong> your breeder name, breeder level and XP, profile style, tank setup (stage, decorations, backdrop, substrate, equipment), creatures (name, variety, genetics, shimmer, generation, date of birth — up to 60) and dex progress.</li>
+  <li><strong>Rankings:</strong> for players on the board — breeder name, level, companion creature, ranking score (breeder XP earned this week, this month and in total), rank and any ring earned by placing. Only the top 100 of each board (this week, this month, all time) are listed; at the end of each week and month the top 3 of the weekly and monthly boards are kept as a placing record.</li>
+  <li><strong>Never shown:</strong> your email address, coins, purchase history, your creatures' care state (fullness, condition, etc.) and your journal.</li>
+  <li><strong>Account identifier (uid):</strong> links ranking rows to showcases. It is not displayed, but it is delivered to the app of players viewing the rankings. The only thing it can be used to read is the showcase you published (saves are accessible only to their owner).</li>
+  <li><strong>Who can see it:</strong> players with a linked (signed-in) account.</li>
+  <li><strong>Likes received:</strong> the number of likes your showcase has received is shown to players viewing it and to you (who liked it is not shown). A like cannot be undone.</li>
+  <li><strong>Likes, reports and blocking:</strong> when you like or report another player's tank, a record is stored (the account identifiers of both players, the time, and — for reports — one of three fixed reasons). It is used to prevent duplicates and to handle reports, and is <strong>deleted after 180 days</strong>. Your block list is stored only on your device.</li>
+  <li><strong>Inappropriate names:</strong> blocked words in breeder and creature names are hidden automatically, and showcases with repeated reports are removed from the rankings and hidden from other players.</li>
+  <li><strong>Turning it off:</strong> you can turn it off on the Rankings screen at any time. Your showcase is cleared immediately and leaves the rankings within about an hour; it may remain briefly (up to about an hour) on screens other players' devices have already loaded. Your ranking score and place are removed, and if you join again your weekly and monthly scores start from 0. To stop the same score from being earned again by leaving and rejoining, your account identifier, a few numbers (an achievement-XP baseline and the counts of likes and reports received) and the time you left are kept for <strong>180 days</strong> and then deleted. A hidden-by-reports status and rings earned by placing also remain after you leave (so that rejoining does not lift a hide). If you request deletion by email (section 11), we delete these too. <strong>Signing out does not turn it off</strong> — participation belongs to your account, so turn it off yourself on the Rankings screen (deleting your account removes it as well).</li>
+  <li><strong>Storage location:</strong> Google Cloud Firestore.</li>
+</ul>
+
 <h2>6. Permissions</h2>
 <ul>
-  <li><strong>Android:</strong> <code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code> (cloud save / loading ads), <code>AD_ID</code> (rewarded ads), <code>POST_NOTIFICATIONS</code> (care reminders — acclimation done, fry arrived, pattern revealed, rest over, hungry, water quality, today's to-dos; never between 22:00 and 08:00), <code>SYSTEM_ALERT_WINDOW</code> · <code>FOREGROUND_SERVICE</code> (optional — "Bubble friends": a small bubble floats over other apps only when you turn it on; it never reads or analyzes other apps' screens), <code>SET_WALLPAPER</code> (optional — "Aquarium wallpaper").</li>
+  <li><strong>Android:</strong> <code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code> (cloud save / loading ads), <code>AD_ID</code> (rewarded ads), <code>POST_NOTIFICATIONS</code> (care reminders — acclimation done, fry arrived, pattern revealed, rest over, hungry, water quality, today's to-dos, ranking deadline (participants only); never between 22:00 and 08:00), <code>SYSTEM_ALERT_WINDOW</code> · <code>FOREGROUND_SERVICE</code> (optional — "Bubble friends": a small bubble floats over other apps only when you turn it on; it never reads or analyzes other apps' screens), <code>SET_WALLPAPER</code> (optional — "Aquarium wallpaper").</li>
   <li><strong>iOS:</strong> notifications (the same care reminders, scheduled on the device), Live Activities (brood-tank progress on the Lock Screen), tracking permission (section 4 — asked only when you watch an ad). A profile photo is picked without photo-library access — the App receives only the one photo you choose, and it stays on your device.</li>
 </ul>
 
@@ -189,7 +219,7 @@ Send an email to <a href="mailto:pkhg3339@gmail.com?subject=Aqua%20Breeder%20acc
 </ol>
 
 <p><strong>Data deleted:</strong> email address, display name, user identifier (uid), and all game progress data stored in the cloud (creatures, brood tank, coins, Dex, records, decorated tank, etc.).<br>
-<strong>Data retained:</strong> the <strong>purchase records</strong> in section 5 (transaction identifier, product ID, coins, time granted, uid) are kept after account deletion as transaction records — for refunds, payment disputes and the record-keeping required by Korea's Act on the Consumer Protection in Electronic Commerce (5 years). They are not used for anything else and are deleted after that period.<br>
+<strong>Data retained:</strong> the <strong>purchase records</strong> in section 5 (transaction identifier, product ID, coins, time granted, uid) are kept after account deletion as transaction records — for refunds, payment disputes and the record-keeping required by Korea's Act on the Consumer Protection in Electronic Commerce (5 years). They are not used for anything else and are deleted after that period. The <strong>like and report records</strong> in section 5-1 (account identifiers and times) may remain after account deletion to prevent duplicates and handle reports, and are deleted 180 days after they were recorded. For accounts that joined the rankings, the <strong>rejoin baseline</strong> in section 5-1 (account identifier, a few numbers, the time you left) likewise remains for 180 days and is then deleted.<br>
 <strong>Local (on-device) data:</strong> separately from cloud deletion, any local data remaining on your device can be removed immediately by uninstalling the app or by using "Method 1" above.</p>
 
 <h2>8. Children</h2>
